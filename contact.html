@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Contact — LuxeDrive</title>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;700;900&family=Outfit:wght@300;400;500;600&display=swap" rel="stylesheet"/>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css"/>
+  <style>
+    :root{--gold: #c9a84c;--dark:#0a0a0a;--dark2:#111;--dark3:#1a1a1a;--dark4:#222;--white:#fff;--grey:#888;}
+    *,*::before,*::after{margin:0;padding:0;box-sizing:border-box;}
+    body{font-family:'Outfit',sans-serif;background:var(--dark);color:var(--white);}
+    nav{position:fixed;top:0;left:0;right:0;z-index:1000;padding:0 5%;display:flex;align-items:center;justify-content:space-between;height:80px;background:rgba(10,10,10,.95);backdrop-filter:blur(20px);border-bottom:1px solid rgba(201,168,76,.15);}
+    .nav-logo{font-family:'Playfair Display',serif;font-size:1.8rem;font-weight:900;letter-spacing:2px;color:var(--white);text-decoration:none;}
+    .nav-logo span{color:var(--gold);}
+    .nav-back{display:flex;align-items:center;gap:.5rem;color:var(--grey);text-decoration:none;font-size:.85rem;transition:color .3s;}
+    .nav-back:hover{color:var(--gold);}
+
+    .contact-wrap{padding:9rem 5% 6rem;display:grid;grid-template-columns:1fr 1fr;gap:5rem;max-width:1200px;margin:0 auto;}
+    @media(max-width:800px){.contact-wrap{grid-template-columns:1fr;gap:3rem;}}
+
+    .contact-label{font-size:.7rem;letter-spacing:4px;text-transform:uppercase;color:var(--gold);margin-bottom:.75rem;display:flex;align-items:center;gap:.75rem;}
+    .contact-label::before{content:'';width:25px;height:1px;background:var(--gold);}
+    .contact-title{font-family:'Playfair Display',serif;font-size:clamp(2rem,4vw,3rem);font-weight:900;line-height:1.2;margin-bottom:1rem;}
+    .contact-desc{color:var(--grey);line-height:1.8;margin-bottom:3rem;font-size:.95rem;}
+
+    .info-item{display:flex;gap:1rem;align-items:flex-start;margin-bottom:1.5rem;}
+    .info-icon{width:44px;height:44px;border:1px solid rgba(201,168,76,.3);border-radius:6px;display:flex;align-items:center;justify-content:center;color:var(--gold);flex-shrink:0;}
+    .info-label{font-size:.7rem;letter-spacing:2px;text-transform:uppercase;color:var(--grey);margin-bottom:.2rem;}
+    .info-val{font-weight:500;}
+
+    .contact-form{background:var(--dark3);border:1px solid rgba(201,168,76,.1);border-radius:12px;padding:2.5rem;}
+    .form-title{font-family:'Playfair Display',serif;font-size:1.5rem;font-weight:700;margin-bottom:.4rem;}
+    .form-sub{color:var(--grey);font-size:.85rem;margin-bottom:2rem;}
+    .form-group{margin-bottom:1.2rem;}
+    .form-group label{display:block;font-size:.72rem;letter-spacing:1px;text-transform:uppercase;color:var(--grey);margin-bottom:.5rem;}
+    .form-group input,.form-group textarea{width:100%;background:var(--dark4);border:1px solid rgba(255,255,255,.08);color:var(--white);padding:.85rem 1rem;border-radius:4px;font-family:'Outfit',sans-serif;font-size:.9rem;outline:none;transition:border-color .3s;}
+    .form-group input:focus,.form-group textarea:focus{border-color:var(--gold);}
+    .form-group textarea{resize:vertical;min-height:120px;}
+    .btn-submit{width:100%;padding:1rem;background:var(--gold);color:var(--dark);border:none;font-family:'Outfit',sans-serif;font-size:.9rem;font-weight:700;letter-spacing:2px;text-transform:uppercase;cursor:pointer;border-radius:4px;transition:all .3s;display:flex;align-items:center;justify-content:center;gap:.6rem;}
+    .btn-submit:hover{background:#e8c97e;transform:translateY(-2px);}
+    .form-msg{padding:.75rem;border-radius:4px;font-size:.85rem;margin-bottom:1rem;display:none;}
+    .form-msg.error{background:rgba(255,80,80,.1);border:1px solid rgba(255,80,80,.3);color:#ff5050;display:block;}
+    .form-msg.success{background:rgba(76,201,168,.1);border:1px solid rgba(76,201,168,.3);color:#4cc9a8;display:block;}
+  </style>
+</head>
+<body>
+<nav>
+  <a href="/" class="nav-logo">LUXE<span>DRIVE</span></a>
+  <a href="/" class="nav-back"><i class="fas fa-arrow-left"></i> Back to Home</a>
+</nav>
+
+<div class="contact-wrap">
+  <div>
+    <div class="contact-label">Get In Touch</div>
+    <h1 class="contact-title">We're Here to <em style="font-style:italic;color:var(--gold)">Help You</em></h1>
+    <p class="contact-desc">Have questions about our fleet? Need help with a booking? Our team is available around the clock to ensure your experience is nothing short of exceptional.</p>
+
+    <div class="info-item">
+      <div class="info-icon"><i class="fas fa-phone"></i></div>
+      <div><div class="info-label">Call Us</div><div class="info-val">+91 98765 43200</div></div>
+    </div>
+    <div class="info-item">
+      <div class="info-icon"><i class="fas fa-envelope"></i></div>
+      <div><div class="info-label">Email</div><div class="info-val">hello@luxedrive.in</div></div>
+    </div>
+    <div class="info-item">
+      <div class="info-icon"><i class="fas fa-location-dot"></i></div>
+      <div><div class="info-label">Locations</div><div class="info-val">Mumbai · Delhi · Bangalore</div></div>
+    </div>
+    <div class="info-item">
+      <div class="info-icon"><i class="fas fa-clock"></i></div>
+      <div><div class="info-label">Hours</div><div class="info-val">24/7 — Always Available</div></div>
+    </div>
+  </div>
+
+  <div class="contact-form">
+    <div class="form-title">Send a Message</div>
+    <div class="form-sub">We'll get back to you within 2 hours</div>
+    <div id="formMsg" class="form-msg"></div>
+    <div class="form-group"><label>Your Name</label><input type="text" id="cName" placeholder="John Doe"/></div>
+    <div class="form-group"><label>Email Address</label><input type="email" id="cEmail" placeholder="you@example.com"/></div>
+    <div class="form-group"><label>Your Message</label><textarea id="cMsg" placeholder="Tell us how we can help..."></textarea></div>
+    <button class="btn-submit" onclick="sendMsg()"><i class="fas fa-paper-plane"></i> Send Message</button>
+  </div>
+</div>
+
+<script>
+  async function sendMsg() {
+    const name=document.getElementById('cName').value;
+    const email=document.getElementById('cEmail').value;
+    const message=document.getElementById('cMsg').value;
+    const msg=document.getElementById('formMsg'); msg.className='form-msg';
+    if(!name||!email||!message){msg.className='form-msg error';msg.textContent='Please fill all fields';return;}
+    try {
+      const res=await fetch('/api/contact',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({name,email,message})});
+      const data=await res.json();
+      if(data.success){msg.className='form-msg success';msg.textContent='Message sent! We\'ll get back to you soon.';document.getElementById('cName').value='';document.getElementById('cEmail').value='';document.getElementById('cMsg').value='';}
+      else{msg.className='form-msg error';msg.textContent=data.message;}
+    }catch(e){msg.className='form-msg error';msg.textContent='Connection error. Please try again.';}
+  }
+</script>
+</body>
+</html>
